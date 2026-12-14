@@ -706,13 +706,5 @@ evidence/
 
 ---
 
-# Integrantes
 
-**Quintana Canorio Samir Erick**
-
-**Sanchez Pajuelo Walter Jesus**
-
-Curso: **Herramientas de Desarrollo Profesional TIC**
-
-Docente: **Jonathan Arturo Jurado Sandoval**
 
